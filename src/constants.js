@@ -85,7 +85,7 @@ export const PROJECTS = [
       "Tune-Together is a real-time chat application where rooms are themed around music. Built with Socket.io for live messaging, Clerk for auth, and a sleek UI. Users join music-genre rooms and chat with others sharing the same taste.",
     tags: ["Next.js", "Socket.io", "Clerk", "Tailwind"],
     image: "/tunetogether.png",
-    link: "https://tunetogether.vercel.app",
+    link: "https://tunetogetherr.vercel.app",
     github: "https://github.com/scripter-kartik/tune-together",
     year: "2024",
     features: [
